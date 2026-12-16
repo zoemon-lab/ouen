@@ -1,0 +1,27 @@
+{
+  "name": "オウエン｜応援歌のプロンプターとメトロノーム",
+  "short_name": "オウエン",
+  "description": "曲：名前・テンポ（BPM）・1小節の拍の数。行：歌詞・何拍か（ふつうは8拍＝2小節）・だれが（リーダー／全員／コール）・振りつけのメモ、「# サビ」などの区切り。かんたん入力：1行1行で「全: 歌詞 // 振り」「[16] リ: …」と書く",
+  "id": "/ouen/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
